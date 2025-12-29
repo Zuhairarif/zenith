@@ -1,0 +1,8 @@
+{
+  "name": "BMW Zenith: AI Personal Productivity Agent",
+  "description": "A high-performance productivity suite integrating agentic reasoning, psychological profiling (Ikigai), auto-microtasking, and reverse-pomodoro logic to optimize human potential.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
